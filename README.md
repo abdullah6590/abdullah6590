@@ -1,5 +1,5 @@
 # Hi 👋, I'm Abdullah:
-🚀 MERN Stack & Next.js Developer | AI Engineer specializing in Machine Learning, Deep Learning, and CV.<br>📫 How to reach me abdullahshah2003@gmail.com<br>⚡ Fun fact I love travel, editing & playing a games<br>
+🚀 MERN Stack Developer | AI Engineer specializing in Machine Learning, Deep Learning, and CV.<br>📫 How to reach me abdullahshah2003@gmail.com<br>⚡ Fun fact I love travel, editing & playing a games<br>
 
 
 ## 🌐 Socials:
