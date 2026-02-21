@@ -1,4 +1,4 @@
-# 💫 About Me:
+# Hi 👋, I'm Abdullah:
 🌱 I’m currently working on MERN Stack(React, NextJs, ExpressJS, NodeJS, MongoDB, Vercel<br>📫 How to reach me abdullahshah2003@gmail.com<br>⚡ Fun fact I love travel, editing & playing a games<br>
 
 
